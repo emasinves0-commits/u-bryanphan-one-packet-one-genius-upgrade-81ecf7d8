@@ -4,16 +4,17 @@
 [![rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/emasinves0-commits/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/rank.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
 [![reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/emasinves0-commits/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/reward.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
 
-One sentence, one upgrade: a pinch of baking soda in the boil.
+One vivid sentence naming the single best real-world upgrade that turns a
+packet of instant noodles into a restaurant-grade bowl.
 
 Packet noodles fail in the strand, not the soup — limp, pale, slick.
 Ramen shops fix that with kansui, alkaline water that firms the chew
-and turns the noodle springy and yellow. A pinch of baking soda from
-any pantry nudges a home boil the same way: the strands come out
-glossy and elastic, snapping against the teeth instead of collapsing
-into salty mush. No shopping list, no garnish theatre — the bowl
+and turns the noodle springy and yellow. Baking soda whisked into the
+boil nudges a home pot the same way: limp curls come out slippery and
+sun-yellow, with the elastic, mineral-rich bite of a hand-pulled fresh
+alkaline noodle. No shopping list, no garnish theatre — the bowl
 changes because the noodle itself changes.
 
 `main.ts` writes the sentence to `entry.txt` for the
 [make.fun](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
-judge. Try the boil tonight and taste the snap.
+judge. Try the boil tonight and taste the bite.
